@@ -1,0 +1,18 @@
+var mediaJSON = {
+  "categories": [
+    {
+      "name": "Movies",
+      "videos": [
+        {
+          "description": "Kung Fu Panda 1 Part 01 — Po begins his kung fu journey with Master Shifu and the Furious Five.",
+          "sources": [
+            "https://raw.githubusercontent.com/Thinhsy277/video/main/Kung%20Fu%20Panda%201%20Part%2001.mp4"
+          ],
+          "subtitle": "By DreamWorks Animation",
+          "thumb": "https://i.imgur.com/8R4bU2M.jpg",
+          "title": "Kung Fu Panda 1 - Part 01"
+        }
+      ]
+    }
+  ]
+};
